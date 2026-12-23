@@ -9,7 +9,7 @@
 
 - 💬 Ask me about **React.js,Next.js,TypeScript,Node.js,Express.js,MongoDB,REST APIs,JWT Authentication,MERN Stack Development**
 
-- 📫 How to reach me **abdisaawel82@gmail.com**
+- 📫 How to reach me **hello@abdisaawel.dev**
 
 - 📄 Know about my experiences [https://docs.google.com/document/d/1aLc9mvW0NULk2Ce_GsEoqSdm82wJRrGo4r1PV3039a4/edit?usp=sharing](https://docs.google.com/document/d/1aLc9mvW0NULk2Ce_GsEoqSdm82wJRrGo4r1PV3039a4/edit?usp=sharing)
 
