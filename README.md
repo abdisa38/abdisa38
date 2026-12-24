@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Abdisa Awel</h1>
-<h3 align="center">I’m passionate about creating practical software solutions that can help solve important problems, using artificial intelligence and scalable web applications. I enjoy the process of taking projects from initial concept and design through development, deployment and maintenance.</h3>
+<h3 align="center"> I am deeply committed to developing useful software solutions that contribute to the resolution of critical issues. From brainstorming and design to development, deployment, and maintenance, I love every step of a project's lifecycle.</h3>
 
 - 🔭 I’m currently working on **MWU BCE**
 
