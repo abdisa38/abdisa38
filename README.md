@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Abdisa Awel</h1>
 <h3 align="center">I'm excited to build real-world software solutions that solve big problems, powered by Ai systems and scalable web apps. I like to take projects from concept and design through development, deployment and maintenance.</h3>
 
-- 🔭 I’m currently working on **MWU Clearance Management System**
+- 🔭 I’m currently working on **MWU BCE**
 
 - 👯 I’m looking to collaborate on **Startup & SaaS Products**
 
