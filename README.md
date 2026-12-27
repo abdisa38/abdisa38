@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Abdisa Awel</h1>
-<h3 align="center">I am deeply committed to software development for solutions that are useful and have an impact in solving important problems. I love every step of the project life cycle; from brainstorming, designing, developing, deploying to maintaining.</h3>
+<h3 align="center">I am very committed to developing useful software solutions that help solve important problems. I love every step of a project, from brainstorming, planning, building, deploying and maintaining it.</h3>
 
 - 🔭 I’m currently working on **MWU BCE**
 
