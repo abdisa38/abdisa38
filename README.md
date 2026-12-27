@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Abdisa Awel</h1>
-<h3 align="center">I am dedicated to creating useful software solutions that solve critical problems and scalable web apps. I enjoy brainstorming, designing, developing, deploying, and maintaining projects.</h3>
+<h3 align="center">I'm a full stack software engineer who likes to solve real problems rather than chase shiny frameworks. I mostly work with TypeScript, Node.js, React, Next.js and MongoDB, but the technology stack is not the main point here. The devil is in the details . How is data modeled ? Who can access what ? What happens when something breaks ? </h3>
 
 - 🔭 I’m currently working on **MWU BCE**
 
